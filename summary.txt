@@ -1,0 +1,15 @@
+
+FINDINGS SUMMARY
+-----------------
+This analysis examines the relationship between weekly U.S. retail gas prices 
+and consumer search interest for "electric car" from 2019 to 2026.
+
+The data shows a strong positive correlation during price spikes. Most notably, 
+the 2022 surge in gas prices (driven by the Russia-Ukraine war) coincided with 
+peak search interest, suggesting consumers actively researched electric vehicles 
+as an alternative when fuel costs became painful. Even after prices declined, 
+search interest remained elevated above pre-2022 levels, suggesting the spike 
+may have had a lasting effect on consumer consideration of EVs.
+
+A similar pattern appears in early 2026, where rising gas prices again 
+correspond with renewed search interest.
